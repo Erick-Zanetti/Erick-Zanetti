@@ -13,23 +13,31 @@ I am a **fullstack developer** with **8 years of experience** working with **Nod
 ### **Databases & Messaging**  
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)  ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)  ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)  ![Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)  
 
+### **AI**  
+![ChatGPT / OpenAI](https://img.shields.io/badge/ChatGPT%20%2F%20OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-111827?style=for-the-badge&logo=anthropic&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-3C79F2?style=for-the-badge&logo=google-gemini&logoColor=white)
+
 ### **Cloud & DevOps**  
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)  ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)  ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)  ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)  ![CI/CD](https://img.shields.io/badge/CI%2FCD-005571?style=for-the-badge&logo=githubactions&logoColor=white)  ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)  
 
 ### **Testing & QA**  
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)  ![Jasmine](https://img.shields.io/badge/Jasmine-8A4182?style=for-the-badge&logo=jasmine&logoColor=white)  ![Karma](https://img.shields.io/badge/Karma-08D16C?style=for-the-badge&logo=karma&logoColor=white)  
 
+### **Observability**
+
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white)
+
 ### **Architecture & Patterns**  
 ![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)  ![Domain-Driven Design](https://img.shields.io/badge/DDD-009688?style=for-the-badge&logo=design&logoColor=white)  ![Clean Code](https://img.shields.io/badge/Clean%20Code-009688?style=for-the-badge&logo=design&logoColor=white)  ![SOLID](https://img.shields.io/badge/SOLID-512BD4?style=for-the-badge&logo=azuredevops&logoColor=white)  ![Event-Driven Architecture](https://img.shields.io/badge/Event--Driven%20Architecture-F05032?style=for-the-badge&logo=azuredevops&logoColor=white)  
 
-### **AI**  
-![ChatGPT / OpenAI](https://img.shields.io/badge/ChatGPT%20%2F%20OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-111827?style=for-the-badge&logo=anthropic&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-3C79F2?style=for-the-badge&logo=google-gemini&logoColor=white)
+📈 **My GitHub Stats:**
 
-📈 **My GitHub Stats:**  
+![Erick's GitHub stats](https://github-readme-stats.vercel.app/api?username=Erick-Zanetti&show_icons=true&theme=dark&include_all_commits=true&count_private=true&cache_seconds=86400)
 
-![Erick's GitHub stats](https://github-readme-stats.vercel.app/api?username=Erick-Zanetti&show_icons=true&theme=dark&include_all_commits=true&count_private=true&v=1) ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Erick-Zanetti&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Erick-Zanetti&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact&cache_seconds=86400)
 
 📫 **Where to find me?**  
 
