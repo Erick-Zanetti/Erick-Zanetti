@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C853,100:00695C&height=140&section=header" width="100%" alt="header wave" />
+
 # 👋 Hello! I'm Erick Zanetti
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Erick-Zanetti&label=Profile%20views&color=0e75b6&style=flat)
@@ -15,7 +17,7 @@ I'm a **fullstack developer** building web products **since 2018**, working main
 - ✍️ Writing about software development on [Medium](https://medium.com/@erickzanetti)
 - 💬 Ask me about Node.js, React, and software architecture
 
-📚 **Technologies and Tools:**  
+## 📚 Technologies and Tools
 
 ### **Languages & Frameworks**  
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)  ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)  ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)  ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)  ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)  
@@ -43,15 +45,29 @@ I'm a **fullstack developer** building web products **since 2018**, working main
 ### **Architecture & Patterns**  
 ![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)  ![Domain-Driven Design](https://img.shields.io/badge/DDD-009688?style=for-the-badge&logo=design&logoColor=white)  ![Clean Code](https://img.shields.io/badge/Clean%20Code-009688?style=for-the-badge&logo=design&logoColor=white)  ![SOLID](https://img.shields.io/badge/SOLID-512BD4?style=for-the-badge&logo=azuredevops&logoColor=white)  ![Event-Driven Architecture](https://img.shields.io/badge/Event--Driven%20Architecture-F05032?style=for-the-badge&logo=azuredevops&logoColor=white)  
 
-📈 **My GitHub Stats:**
-
-![Erick's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=Erick-Zanetti&show_icons=true&theme=dark&include_all_commits=true&cache_seconds=86400)
-
-![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Erick-Zanetti&theme=dark&hide_border=false&layout=compact&cache_seconds=86400)
-
-📫 **Where to find me?**  
+## 📫 Where to find me?
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/erickzanetti)  [![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@erickzanetti)  
 
-💡 **Like my work?**  
+## 💡 Like my work?
+
 If you'd like to discuss technology, development, or just have a chat, feel free to reach out! 😃
+
+## 📈 My GitHub Stats
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-five.vercel.app/api?username=Erick-Zanetti&show_icons=true&theme=dark&include_all_commits=true&cache_seconds=86400">
+  <img alt="Erick's GitHub stats" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Erick-Zanetti&show_icons=true&include_all_commits=true&cache_seconds=86400">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Erick-Zanetti&theme=dark&hide_border=false&layout=compact&cache_seconds=86400">
+  <img alt="Top Langs" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Erick-Zanetti&hide_border=false&layout=compact&cache_seconds=86400">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Erick-Zanetti&theme=dark&hide_border=false">
+  <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=Erick-Zanetti&hide_border=false">
+</picture>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C853,100:00695C&height=90&section=footer" width="100%" alt="footer wave" />
