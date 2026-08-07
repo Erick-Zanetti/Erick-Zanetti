@@ -35,9 +35,9 @@ I am a **fullstack developer** with **8 years of experience** working with **Nod
 
 📈 **My GitHub Stats:**
 
-![Erick's GitHub stats](https://github-readme-stats.vercel.app/api?username=Erick-Zanetti&show_icons=true&theme=dark&include_all_commits=true&count_private=true&cache_seconds=86400)
+![Erick's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=Erick-Zanetti&show_icons=true&theme=dark&include_all_commits=true&cache_seconds=86400)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Erick-Zanetti&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact&cache_seconds=86400)
+![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Erick-Zanetti&theme=dark&hide_border=false&layout=compact&cache_seconds=86400)
 
 📫 **Where to find me?**  
 
