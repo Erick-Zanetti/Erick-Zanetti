@@ -1,9 +1,19 @@
 # 👋 Hello! I'm Erick Zanetti
 
+<p align="center">
+  <a href="https://github.com/Erick-Zanetti">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F59E0B&center=true&vCenter=true&width=560&lines=Fullstack+Developer+%7C+Node.js+%26+React;Clean+Architecture%2C+DDD+%26+Event-Driven;AI-assisted+engineering+every+day;From+MVP+to+production+deploy" alt="Typing SVG" />
+  </a>
+</p>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Erick-Zanetti&label=Profile%20views&color=0e75b6&style=flat)
 
-I am a **fullstack developer** with **8 years of experience** working with **Node.js, Angular, and React**. Currently, I focus on **Node.js and React**, always striving to improve my skills and share knowledge with the community.
+I'm a **fullstack developer** building web products **since 2018**, working mainly with **Node.js, React, and Angular**. I care deeply about **Clean Architecture, DDD, and event-driven systems**, and I bring **AI agents into my daily engineering workflow** — from planning to code review.
+
+- 🔭 Currently building personal finance tools and AI-powered dev automations
+- 🌱 Exploring AI agents, MCP servers, and LLM-assisted workflows
+- ✍️ Writing about software development on [Medium](https://medium.com/@erickzanetti)
+- 💬 Ask me about Node.js, React, and software architecture
 
 📚 **Technologies and Tools:**  
 
