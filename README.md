@@ -57,13 +57,13 @@ If you'd like to discuss technology, development, or just have a chat, feel free
 ## 📈 My GitHub Stats
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-five.vercel.app/api?username=Erick-Zanetti&show_icons=true&theme=dark&include_all_commits=true&cache_seconds=86400">
-  <img alt="Erick's GitHub stats" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Erick-Zanetti&show_icons=true&include_all_commits=true&cache_seconds=86400">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-kappa-azure-21.vercel.app/api?username=Erick-Zanetti&show_icons=true&theme=dark&include_all_commits=true&count_private=true&cache_seconds=86400">
+  <img alt="Erick's GitHub stats" src="https://github-readme-stats-kappa-azure-21.vercel.app/api?username=Erick-Zanetti&show_icons=true&include_all_commits=true&count_private=true&cache_seconds=86400">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Erick-Zanetti&theme=dark&hide_border=false&layout=compact&cache_seconds=86400">
-  <img alt="Top Langs" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Erick-Zanetti&hide_border=false&layout=compact&cache_seconds=86400">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-kappa-azure-21.vercel.app/api/top-langs/?username=Erick-Zanetti&theme=dark&hide_border=false&layout=compact&cache_seconds=86400">
+  <img alt="Top Langs" src="https://github-readme-stats-kappa-azure-21.vercel.app/api/top-langs/?username=Erick-Zanetti&hide_border=false&layout=compact&cache_seconds=86400">
 </picture>
 
 <picture>
