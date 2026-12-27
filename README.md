@@ -2,11 +2,9 @@
 
 # Erick Zanetti
 
-**Fullstack engineer** · Node.js, React & Angular · building web products since 2018
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C853&center=true&vCenter=true&width=560&lines=Fullstack+Developer+%7C+Node.js+%26+React;Clean+Architecture%2C+DDD+%26+Event-Driven;AI-assisted+engineering+every+day;From+MVP+to+production+deploy" alt="Fullstack developer, Node.js and React" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/erickzanetti) [![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@erickzanetti)
-
-<img src="https://www.gitskins.com/api/section/galaxy?username=erick-zanetti&theme=midnight" width="100%" alt="Erick's repositories drawn as a galaxy, one star per repository" />
 
 </div>
 
